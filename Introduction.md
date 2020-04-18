@@ -35,7 +35,7 @@ The corporate goal is to promote this application to other countries and not jus
 3. Figma – https://www.figma.com
 4. For the detailed code implementation of SGFit, please refer our GitHub Repository at the following link. – https://github.com/guptajay/SGFit
 5. For a detailed demo and walkthrough of SGFit, please refer to the demo video uploaded in YouTube at the following link. – https://youtu.be/EYn3T_xCobg 
-6. For an understanding of the water intake target calculation, please view the following links and research papers – 
+6. For an understanding of the water intake target calculation, please view the following links and research papers –    
 `https://www.slenderkitchen.com/article/how-to-calculate-how-much-water-you-should-drink-a-day`   
 `https://apps.dtic.mil/dtic/tr/fulltext/u2/a455935.pdf`  
 `https://www.slenderkitchen.com/article/how-to-calculate-how-much-water-you-should-drink-aday`  
